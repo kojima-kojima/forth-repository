@@ -1,0 +1,68 @@
+.search-form__content {
+    margin: 0 auto;
+    /* 上下は0、左右は自動で「真ん中寄せ」にする */
+    padding: 60px 15px;
+    /* 内側に余白を作る（上下に60px、左右に15px） */
+    max-width: 1230px;
+    /* 横幅の限界を1230pxに制限する（広がりすぎ防止） */
+}
+
+.search-form__content-title {
+    text-align: center;
+    /* 文字（タイトル）を中央揃えにする */
+}
+
+.search-form {
+    display: flex;
+    /* 中身（入力欄やボタン）を「横一列」に並べる */
+    justify-content: center;
+    /* 横並びにした要素を、中心に寄せて並べる */
+}
+
+.search-form__item {
+    padding: 0 5px;
+    /* 左右に5pxずつ隙間をあけて、隣とくっつかないようにする */
+    width: 300px;
+    /* 入力欄のブロックの幅を300pxにする */
+}
+
+.search-form__item-select {
+    padding: 10px;
+    /* 枠線と文字の間に10pxの余裕を作る */
+    width: 100%;
+    /* 親（300px）の幅いっぱいに広げる */
+    height: 40px;
+    /* 高さを40pxに固定する */
+    border: 1px solid #ddd;
+    /* 1pxの太さで、薄いグレーの実線の枠をつける */
+    border-radius: 3px;
+    /* 角を3px分、ほんのり丸くする */
+    appearance: none;
+    /* ブラウザ標準の見た目（▼ボタンなど）をリセットする */
+}
+
+.search-form__button {
+    padding: 0 5px;
+    /* ボタンの左右に5pxの隙間を作る */
+    width: 120px;
+    /* ボタンのブロックの幅を120pxにする */
+}
+
+.search-form__button-submit {
+    padding: 10px;
+    /* ボタンの中の文字の周りに余白を作る */
+    width: 100%;
+    /* 親（120px）の幅いっぱいに広げる */
+    height: 40px;
+    /* ボタンの高さを40pxにする（入力欄と合わせる） */
+    border: none;
+    /* ボタン特有の枠線を消す */
+    border-radius: 3px;
+    /* ボタンの角を丸くする */
+    background: #000;
+    /* 背景色を「黒」にする */
+    color: #fff;
+    /* 文字の色を「白」にする */
+    cursor: pointer;
+    /* マウスを乗せたときに「指のマーク」に変える */
+}

@@ -1,0 +1,63 @@
+.result__content {
+    margin: 0 auto;
+    /* 上下余白は0、左右は自動で「中央寄せ」にする */
+    padding: 60px 15px;
+    /* 内側に余白を作る（上下に60px、左右に15px） */
+    max-width: 1230px;
+    /* 横幅が1230px以上にならないよう制限する */
+}
+
+.result-cards {
+    display: flex;
+    /* 中のカードを「横一列」に並べる */
+    justify-content: center;
+    /* 横並びにしたカードを中央に寄せる */
+}
+
+.result-card {
+    margin: 0 20px;
+    /* カード同士の間に左右20pxずつの隙間を作る */
+    width: 360px;
+    /* カード1枚の横幅を360pxに固定する */
+    border-radius: 3px;
+    /* カードの角を3px分、ほんのり丸くする */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .15);
+    /* 下方向に薄い影をつけて浮いているように見せる */
+}
+
+.result-card__img-wrapper {
+    position: relative;
+    /* 中の画像を自由に配置するための「基準点」にする */
+    padding-top: 56.25%;
+    /* 横幅に対して「16:9」の比率で高さを確保する（画像の土台） */
+}
+
+.result-card__img {
+    position: absolute;
+    /* 土台（wrapper）に対して自由に配置する */
+    top: 50%;
+    /* 上から50%の位置に配置する */
+    width: 100%;
+    /* 幅をカードいっぱいに広げる */
+    height: 100%;
+    /* 高さをカードいっぱいに広げる */
+    transform: translateY(-50%);
+    /* 縦方向のズレを微調整して、完全に中央に合わせる */
+}
+
+.result-card__body {
+    display: flex;
+    /* 中の文字（都市名と時間）を横並びにする */
+    justify-content: space-between;
+    /* 文字同士を「左端と右端」にわけて配置する */
+    padding: 15px;
+    /* カードの文字の周りに15pxの余白を作る */
+}
+
+.result-card__city,
+.result-card__time {
+    margin: 0;
+    /* 文字の上下にある余計な隙間を消す */
+    font-size: 18px;
+    /* 文字の大きさを18pxにする */
+}
